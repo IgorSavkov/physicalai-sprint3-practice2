@@ -36,6 +36,6 @@
 
 ## Результаты
 
-Таблица и выводы будут заполнены по завершённым прогонам.
+[Отчёт по пяти экспериментам](report/REPORT.md) и [таблица наблюдений](report/observations.csv).
 
 Основа проекта — [учебный шаблон, коммит 70ea0fe](https://github.com/novikov-denis/ap-physicalai-1/tree/70ea0fe0e039846126bd0f87f38738b710a0d515).

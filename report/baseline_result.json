@@ -1,0 +1,96 @@
+{
+  "experiment": "baseline",
+  "attempt": "20261229T142708507276Z",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "changed": {},
+  "final_mean_reward": 1396.20654296875,
+  "mean_reward_before_iter_100": 400.79873279689514,
+  "training_seconds": 2468.397403194,
+  "final_checkpoint": "model_1000.pt",
+  "success_count": 10,
+  "grasp_count": 10,
+  "episodes": [
+    {
+      "seed": 42,
+      "distance_m": 0.005282491911202669,
+      "peak_cube_z_m": 0.2626309394836426,
+      "grasped": true,
+      "success": true,
+      "reward_default_scales": 1491.6712201237679
+    },
+    {
+      "seed": 43,
+      "distance_m": 0.009091619402170181,
+      "peak_cube_z_m": 0.41337355971336365,
+      "grasped": true,
+      "success": true,
+      "reward_default_scales": 1515.6903542280197
+    },
+    {
+      "seed": 44,
+      "distance_m": 0.005522327963262796,
+      "peak_cube_z_m": 0.32923731207847595,
+      "grasped": true,
+      "success": true,
+      "reward_default_scales": 1513.0999845862389
+    },
+    {
+      "seed": 45,
+      "distance_m": 0.04688742384314537,
+      "peak_cube_z_m": 0.2609694302082062,
+      "grasped": true,
+      "success": true,
+      "reward_default_scales": 1266.4709087014198
+    },
+    {
+      "seed": 46,
+      "distance_m": 0.009120344184339046,
+      "peak_cube_z_m": 0.3048006594181061,
+      "grasped": true,
+      "success": true,
+      "reward_default_scales": 1565.4041919708252
+    },
+    {
+      "seed": 47,
+      "distance_m": 0.007256219629198313,
+      "peak_cube_z_m": 0.29015958309173584,
+      "grasped": true,
+      "success": true,
+      "reward_default_scales": 1621.3461917638779
+    },
+    {
+      "seed": 48,
+      "distance_m": 0.006975235417485237,
+      "peak_cube_z_m": 0.3256648778915405,
+      "grasped": true,
+      "success": true,
+      "reward_default_scales": 1532.996786415577
+    },
+    {
+      "seed": 49,
+      "distance_m": 0.01884213089942932,
+      "peak_cube_z_m": 0.38732707500457764,
+      "grasped": true,
+      "success": true,
+      "reward_default_scales": 1406.954297363758
+    },
+    {
+      "seed": 50,
+      "distance_m": 0.0036481416318565607,
+      "peak_cube_z_m": 0.4103713631629944,
+      "grasped": true,
+      "success": true,
+      "reward_default_scales": 1574.5804086327553
+    },
+    {
+      "seed": 51,
+      "distance_m": 0.00788789801299572,
+      "peak_cube_z_m": 0.33612823486328125,
+      "grasped": true,
+      "success": true,
+      "reward_default_scales": 1571.8684222698212
+    }
+  ],
+  "success_threshold_m": 0.05
+}

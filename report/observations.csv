@@ -1,0 +1,6 @@
+﻿эксперимент,настройки,финальный mean_reward,SR,"время обучения, с",наблюдение,график
+baseline,"EXP_NAME=baseline, NUM_ENVS=4096, MAX_ITERS=1001, {}",1396.2065,10/10,2468.4,Куб выше 0.2 м в 10 эп. Куб в пределах 5 см от цели в 10 эп.,baseline_reward_curve.png
+max_iters_500,"EXP_NAME=max_iters_500, NUM_ENVS=4096, MAX_ITERS=500, {'max_iters': 500}",1284.332,8/10,1281.1,Куб выше 0.2 м в 10 эп. Куб в пределах 5 см от цели в 8 эп.,max_iters_500_reward_curve.png
+box_target_strong,"EXP_NAME=box_target_strong, NUM_ENVS=4096, MAX_ITERS=1001, {'box_target': 40.0}",876.6602,0/10,2468.8,Куб выше 0.2 м в 0 эп. Куб в пределах 5 см от цели в 0 эп.,box_target_strong_reward_curve.png
+qpos_strong,"EXP_NAME=qpos_strong, NUM_ENVS=4096, MAX_ITERS=1001, {'robot_target_qpos': 30.0}",4537.9214,0/10,2045.7,Куб выше 0.2 м в 0 эп. Куб в пределах 5 см от цели в 0 эп.,qpos_strong_reward_curve.png
+learning_rate_half,"EXP_NAME=learning_rate_half, NUM_ENVS=4096, MAX_ITERS=1001, {'learning_rate': 0.0005}",1439.8214,10/10,2245.1,Куб выше 0.2 м в 10 эп. Куб в пределах 5 см от цели в 10 эп.,learning_rate_half_reward_curve.png
